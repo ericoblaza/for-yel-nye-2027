@@ -1,12 +1,12 @@
 const BACKGROUND_MUSIC_SRC = "assets/background.mp3";
 
 const MEMORIES = [
-  { name: "Just us", file: "01", caption: "The whole world can wait." },
-  { name: "Night out", file: "02", caption: "Same drinks, same laugh." },
-  { name: "Caught on camera", file: "03", caption: "Even ordinary days look like this." },
-  { name: "Mirror check", file: "04", caption: "Matching shades, matching mood." },
-  { name: "On the go", file: "05", caption: "Busy days, still us." },
-  { name: "Grocery date", file: "06", caption: "Simple errands, still my favorite person." },
+  { name: "Just us", file: "01", caption: "kyot ta diri!" },
+  { name: "Night out", file: "02", caption: "our first ever cinema date oh HAHAHAHAH" },
+  { name: "Caught on camera", file: "03", caption: "kamsami sa dinner ani nga time 🥰" },
+  { name: "Mirror check", file: "04", caption: "u always buy me uniqlo shirt" },
+  { name: "On the go", file: "05", caption: "night walks sa boulevard nya pan os diay imong taho" },
+  { name: "Grocery date", file: "06", caption: "grocery para naay ma kaon" },
 ];
 
 const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP"];
