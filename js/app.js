@@ -7,6 +7,7 @@ const MEMORIES = [
   { name: "Mirror check", file: "04", caption: "u always buy me uniqlo shirt" },
   { name: "On the go", file: "05", caption: "night walks sa boulevard nya pan os diay imong taho" },
   { name: "Grocery date", file: "06", caption: "grocery para naay ma kaon" },
+  { name: "Too spicy", file: "07", caption: "we had to order milk kay halang kaayo ang sili lmao" },
 ];
 
 const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG", "WEBP"];
@@ -28,6 +29,7 @@ const envelopeBtn = document.getElementById("envelopeBtn");
 const letter = document.getElementById("letter");
 
 let monthIndex = 0;
+let renderId = 0;
 let stars = [];
 let particles = [];
 let rockets = [];
@@ -174,6 +176,7 @@ function loadMonthPhoto(file) {
 }
 
 async function renderMonth() {
+  const id = ++renderId;
   const memory = MEMORIES[monthIndex];
   monthName.textContent = memory.name;
   monthCaption.textContent = memory.caption;
@@ -188,6 +191,7 @@ async function renderMonth() {
   });
 
   const src = await loadMonthPhoto(memory.file);
+  if (id !== renderId) return;
   if (src) {
     monthPhoto.src = src;
     photoFrame.classList.add("has-photo");
